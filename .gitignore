@@ -1,0 +1,33 @@
+# Reports can describe real leaks (values are redacted, but locations are not): never commit them
+batman-report*/
+batman-*/
+batman-out/
+org-findings.csv
+org-repos.csv
+ORG-REPORT.md
+
+# Saved mirror clones contain the leaked material itself
+*.git/
+batman-clones/
+
+# Local secrets and environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+venv/
+
+# Python / editor / OS noise
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Local working material, not part of the tool
+Claude outputs/
+.claude/

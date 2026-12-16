@@ -1,0 +1,19 @@
+{
+  "_comment": "Keep this file OUTSIDE the repository you scan (the scanner refuses a config inside the target, so a repo cannot allowlist itself). Every entry needs a reason.",
+  "min_severity": "low",
+  "fail_on": "high",
+  "ignore": [
+    {
+      "fingerprint": "0123456789",
+      "rule": "jwt",
+      "reason": "Sample token from vendor docs; verified revoked on 2026-12-10",
+      "expires": "2027-06-30"
+    }
+  ],
+  "ignore_paths": [
+    {
+      "glob": "vendor/**",
+      "reason": "Third-party code scanned in its own repository"
+    }
+  ]
+}
