@@ -4,7 +4,7 @@
 
 GitHub-Batman scans a Git repository's **entire history**, not just the files you can see today. It reports leaked secrets, sensitive data, and commits that people assumed were gone: deleted files, force-pushed branches, dangling objects. It also maps every domain the code has ever referenced.
 
-![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-brightgreen) ![Output](https://img.shields.io/badge/output-Markdown%20%7C%20JSON%20%7C%20SARIF-orange)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-brightgreen) ![Output](https://img.shields.io/badge/output-Markdown%20%7C%20JSON%20%7C%20SARIF-orange) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 > ⚠️ **Authorized use only.** Scan only repositories you own or have written permission to audit. The tool records who authorized each scan and **never** uses a discovered credential against a live system.
 
