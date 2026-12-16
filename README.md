@@ -31,6 +31,7 @@ GitHub-Batman scans a Git repository's **entire history**, not just the files yo
 - [Known limits](#known-limits)
 - [Tests](#tests)
 - [Credits](#credits)
+- [License](#license)
 
 ---
 
@@ -346,3 +347,7 @@ Several design ideas came from [skill-scanner](https://github.com/FrancoisChaste
 ## Disclaimer
 
 This tool is for **education, defensive security and authorized auditing**. You are responsible for having permission to scan any repository you point it at. If you find a real leak in someone else's project, report it privately through the project's security policy rather than publishing it.
+
+## License
+
+[MIT](LICENSE). The license covers the code, not permission to scan anyone else's repositories.
